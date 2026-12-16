@@ -1,0 +1,23 @@
+{
+  "name": "Block Puzzle - Cắt Vô Hạn",
+  "short_name": "Xếp Khối",
+  "description": "Game xếp khối 3D trên điện thoại với số lần cắt vô hạn",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf1de",
+  "theme_color": "#fff7ea",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
